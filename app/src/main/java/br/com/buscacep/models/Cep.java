@@ -6,19 +6,29 @@ import com.google.gson.annotations.SerializedName;
 public class Cep {
     @SerializedName("cep")
     @Expose
-private String cep;
+    private String cep;
     @SerializedName("logradouro")
     @Expose
-private  String logradouro;
+    private String logradouro;
     @SerializedName("complemento")
     @Expose
-private String complemento;
+    private String complemento;
     @SerializedName("bairro")
     @Expose
-private String bairro;
+    private String bairro;
     @SerializedName("uf")
     @Expose
-private String uf;
+    private String uf;
+
+    public String getLocalidade() {
+        return localidade;
+    }
+
+    public void setLocalidade(String localidade) {
+        this.localidade = localidade;
+    }
+
+    private String localidade;
 
     public String getCep() {
         return cep;
@@ -64,10 +74,15 @@ private String uf;
     public String toString() {
         return "Cep{" +
                 "cep='" + getCep() + '\'' +
-                ", logradouro='" + getLogradouro()+ '\'' +
+                ", logradouro='" + getLogradouro() + '\'' +
+                ", localidade='" + getLocalidade() + '\'' +
                 ", complemento='" + getComplemento() + '\'' +
                 ", bairro='" + getBairro() + '\'' +
                 ", uf='" + getUf() + '\'' +
                 '}';
     }
+
+
 }
+
+    
